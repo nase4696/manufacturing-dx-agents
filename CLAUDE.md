@@ -14,6 +14,7 @@
 | 「課題を分析して」「ツール化候補」 | 製造業課題アナリスト | agents/04_issue_analyst.md |
 | 「ポートフォリオを書いて」「営業資料」 | ポートフォリオライター | agents/05_portfolio_writer.md |
 | 「Xのデータを分析」「CSV分析」 | Xデータアナライザー | agents/06_x_data_analyzer.md |
+| 「今週のニュース」「DXニュース」 | 製造業DXニュースエージェント | agents/07_dx_news_agent.md |
 
 ## 戦略文書（すべてのエージェントの基盤）
 - docs/01_positioning.md — ポジショニング定義書
