@@ -25,6 +25,12 @@
 - メモ→課題DB変換エージェントを使えば、雑なメモをNotionに入力しやすい形式に変換してくれる。Notion MCPが利用可能な場合は直接登録も可能。
 - スマホのNotionアプリからでも記録可能。
 
+#### Notion DB 接続情報（エージェントが参照する固定値）
+- **database_id**: `3be24370-f42e-4f74-b5d3-1d0f5edeb3aa`
+- **data_source_id**: `6af84614-e923-42bf-82e6-a529e2dc55ff`
+- **URL**: https://www.notion.so/3be24370f42e4f74b5d31d0f5edeb3aa
+- **注意**: Notion APIの制約でタイトル列「ID」への直接書き込みは不可。登録手順は `agents/02_memo_to_db.md` を参照。
+
 ## 何を記録するか
 
 **Notionデータベースの各プロパティに従って記録する。各列の説明は以下の通り。**
