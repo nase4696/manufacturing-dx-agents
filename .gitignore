@@ -5,5 +5,4 @@ __pycache__/
 *.pyc
 .env
 node_modules/
-originals/
 SETUP_TASKS.md
