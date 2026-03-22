@@ -1,7 +1,7 @@
 ---
 name: weekly
 description: "週次レビュー: 今週の投稿スケジュールと課題DB登録状況を確認する"
-allowed-tools: Read, WebSearch, WebFetch
+allowed-tools: Read, WebSearch, WebFetch, mcp__notion__notion-create-pages, mcp__notion__notion-update-data-source, mcp__notion__notion-fetch
 context: fork
 ---
 

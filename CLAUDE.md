@@ -9,8 +9,8 @@
 
 | エージェント名 | トリガー例 | スラッシュコマンド |
 |---|---|---|
-| x-post-agent | 「投稿を作って」「Xのネタ」 | `/post` |
-| memo-to-db-agent | 「メモをDBに」「課題を記録」 | `/memo` |
+| x-post-agent | 「投稿を作って」「Xのネタ」 | - |
+| memo-to-db-agent | 「メモをDBに」「課題を記録」 | - |
 | cs-proposal-agent | 「提案文を作って」「この案件に応募」 | - |
 | issue-analyst-agent | 「課題を分析して」「ツール化候補」 | - |
 | portfolio-writer-agent | 「ポートフォリオを書いて」「営業資料」 | - |
@@ -34,7 +34,7 @@
 ### エージェントの使い方
 - エージェントは `.claude/agents/` に配置済み。Claude Code が自動認識する
 - 手動で指定する場合: 「x-post-agent を使って」のように名前で呼び出す
-- スラッシュコマンドも利用可能: `/post`, `/memo`, `/weekly`
+- スラッシュコマンドも利用可能: `/weekly`
 
 ### Notion MCP の使用制限
 - 1セッションあたりの Notion MCP 呼び出しは最小限に（目安: 合計20kトークン以内）
