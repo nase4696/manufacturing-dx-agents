@@ -39,6 +39,11 @@ if echo "$PROMPT" | grep -qiE 'ニュース|DXニュース|DX.*最新|トレン�
   hints+=("🎯 AGENT HINT: dx-news-agent が対応できます（.claude/agents/dx-news-agent.md 参照）")
 fi
 
+# デイリータスク関連
+if echo "$PROMPT" | grep -qiE '今日のタスク|デイリー|日課|daily'; then
+  hints+=("🎯 AGENT HINT: /daily スキルが対応できます（.claude/skills/daily/SKILL.md 参照）")
+fi
+
 if [ ${#hints[@]} -gt 0 ]; then
   for hint in "${hints[@]}"; do
     echo "$hint"
