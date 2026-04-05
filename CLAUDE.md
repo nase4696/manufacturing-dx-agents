@@ -16,6 +16,7 @@
 | portfolio-writer-agent | 「ポートフォリオを書いて」「営業資料」 | - |
 | x-data-analyzer-agent | 「XのCSVを分析」「投稿効果を確認」 | - |
 | dx-news-agent | 「今週のDXニュース」「ニュースから投稿ネタ」 | - |
+| linkedin-post-agent | 「LinkedIn投稿を作って」「LinkedIn用に書いて」 | - |
 
 ## 戦略文書（すべてのエージェントの基盤）
 - docs/01_positioning.md — ポジショニング定義書
