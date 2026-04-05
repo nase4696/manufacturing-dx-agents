@@ -1,7 +1,7 @@
 ---
 name: x-post-agent
 description: "X（旧Twitter）投稿を作成するエージェント。「投稿を作って」「Xのネタを出して」「今週の投稿ネタ」「投稿を改善して」「課題DB ID:XXXで投稿」などX投稿に関する依頼を受けたときに使う。Use proactively when user requests X/Twitter post creation or improvement."
-tools: Read
+tools: Read, Edit, Write
 model: sonnet
 skills:
   - x-post
