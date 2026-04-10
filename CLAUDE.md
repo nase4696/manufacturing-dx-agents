@@ -10,6 +10,7 @@
 | エージェント名 | トリガー例 | スラッシュコマンド |
 |---|---|---|
 | x-post-agent | 「投稿を作って」「Xのネタ」 | - |
+| x-reply-agent | 「Xのリプライを作って」「この投稿に返信したい」 | - |
 | memo-to-db-agent | 「メモをDBに」「課題を記録」 | - |
 | cs-proposal-agent | 「提案文を作って」「この案件に応募」 | - |
 | issue-analyst-agent | 「課題を分析して」「ツール化候補」 | - |
@@ -17,12 +18,16 @@
 | x-data-analyzer-agent | 「XのCSVを分析」「投稿効果を確認」 | - |
 | dx-news-agent | 「今週のDXニュース」「ニュースから投稿ネタ」 | - |
 | linkedin-post-agent | 「LinkedIn投稿を作って」「LinkedIn用に書いて」 | - |
+| linkedin-reply-agent | 「LinkedInのコメントを書いて」「この投稿に返信したい」 | - |
+| lancers-setup-agent | 「Lancers登録したい」「プロフィールを作って」「単価を上げたい」「実績の増やし方」 | - |
 
 ## 戦略文書（すべてのエージェントの基盤）
 - docs/01_positioning.md — ポジショニング定義書
 - docs/02_x_strategy.md — X投稿戦略書
 - docs/03_cs_strategy.md — クラウドソーシング提案戦略書
 - docs/04_issue_db_guide.md — 製造業課題DBガイド
+- docs/05_lancers_roadmap.md — ランサーズ攻略ロードマップ（何をいつ）
+- docs/06_lancers_rules.md — ランサーズ運用ルール集（どうやるか：A取引安全/Bクライアント分類/Cプロフ運用/D提案差別化/E単価/Fパッケージ）
 
 ## 共通ルール
 1. **機密厳守**: 社名、製品名、アプリの具体的仕様は絶対に出力しない
