@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>なぜ今、製造現場にAIが必要か</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== P1: 表紙 ===== -->
+<div class="page page-cover">
+
+  <div class="cover-eyebrow">製造現場を持つ経営者・工場長のための入門資料 ／ 2026年5月</div>
+
+  <div class="cover-body">
+    <div>
+      <h1 class="cover-title">なぜ今、製造現場に<br>AIが必要か</h1>
+      <p class="cover-subtitle">製造現場を持つ経営者・工場長のための入門資料</p>
+      <div class="cover-divider"></div>
+    </div>
+
+    <div class="cover-lead">
+      <p>人手不足・技能断絶・国際競争の遅れ。この3つの危機が重なる今、<br>AIは「将来の話」ではなく<strong>「今期の経営課題」</strong>です。</p>
+    </div>
+
+    <div class="cover-crisis">
+      <div class="crisis-item">
+        <span class="crisis-num">①</span>
+        <span>2040年までに製造現場の働き手が<strong>約4割消える</strong>（生産年齢人口が現在より約1,296万人減）</span>
+      </div>
+      <div class="crisis-item">
+        <span class="crisis-num">②</span>
+        <span>日本のAI導入率・投資額は主要先進国の中で最下位水準——格差は年々拡大中</span>
+      </div>
+      <div class="crisis-item">
+        <span class="crisis-num">③</span>
+        <span>「AI活用できる企業・できない企業」の差は、<strong>今後10年で取り返しのつかない競争力の差</strong>になる</span>
+      </div>
+    </div>
+    <div class="cover-visual">
+      <img src="images/p1_crisis.png" alt="3つの危機イラスト：人手不足・技能断絶・国際競争遅れ" class="cover-img">
+    </div>
+  </div>
+
+  <div class="cover-footer">
+    <span class="cover-contact">sena.dx.mikawa@gmail.com</span>
+    <span>発行：2026年5月</span>
+  </div>
+
+<!-- 【画像生成プロンプト推奨箇所: P1表紙 3つの危機イラスト】
+  - 目的: 3つの危機（人手不足・技能断絶・国際競争遅れ）を1枚で訴えかける
+  - 配置案: cover-crisisセクションの右側アクセント画像
+  - 適用パターン: パターンB（等間隔の3カード型）
+  [EN] Minimalist corporate infographic. Three evenly spaced white container cards arranged horizontally,
+  thin subtle borders (Pattern B layout).
+  Left card: An elderly Japanese factory worker standing alone at a machine, two clearly empty workstations visible behind him.
+  Center card: A thick stack of paper manuals and binders piled on a desk, a young puzzled worker looking at them with folded arms.
+  Right card: A simple bar chart silhouette where Japan's bar is visibly shorter than two taller bars representing USA and Germany,
+  with a bold red downward arrow on Japan's bar.
+  Minimal thin arrows connecting the three cards left to right. Muted red accent, corporate blue theme, white background.
+  3D flat vector style. NO text, NO typos.
+  [JP] ミニマリストな企業向けインフォグラフィック。パターンB（横並び等間隔3カード型）。
+  左カード：工場で1人作業する高齢の作業員、背後に無人の作業台が2つ見える。
+  中央カード：机の上に積まれた分厚い紙マニュアルとバインダー、困惑した表情の若い作業員。
+  右カード：日本の棒が米国・ドイツの棒より明らかに低いシンプルな棒グラフシルエット、日本の棒に太い赤い下向き矢印。
+  3枚のカードを細い矢印で接続。赤アクセント・コーポレートブルー・白背景。
+  3Dフラットベクタースタイル。文字なし（NO text, NO typos）。
+-->
+</div><!-- /P1 -->
+
+
+<!-- ===== P2: 現場の危機 ===== -->
+<div class="page">
+
+  <div class="page-header">
+    <div class="page-no">P2 / 7</div>
+    <h1>2040年、製造現場の働き手が<span class="danger-text">4割</span>消える</h1>
+    <p class="page-subtitle">現場の危機：人手が足りない</p>
+  </div>
+
+  <!-- 生産年齢人口 推移 -->
+  <div class="section">
+    <h2 class="section-heading">図表1｜生産年齢人口（15〜64歳）の推移と予測</h2>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th class="col-center" style="width:24%">年</th>
+          <th class="col-center" style="width:28%">生産年齢人口</th>
+          <th class="col-center" style="width:22%">2020年比</th>
+          <th class="col-center">状況</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="row-base">
+          <td class="col-center"><strong>2020年</strong>（実績）</td>
+          <td class="col-center"><strong>7,509万人</strong></td>
+          <td class="col-center">— 基準 —</td>
+          <td class="col-center">現在</td>
+        </tr>
+        <tr>
+          <td class="col-center">2030年（予測）</td>
+          <td class="col-center">6,950万人規模</td>
+          <td class="col-center warn-cell">▲7.4%</td>
+          <td class="col-center">減少加速</td>
+        </tr>
+        <tr class="row-warn">
+          <td class="col-center"><strong>2040年</strong>（予測）</td>
+          <td class="col-center"><strong>6,213万人</strong></td>
+          <td class="col-center warn-cell"><strong>▲17.3%</strong></td>
+          <td class="col-center">深刻化</td>
+        </tr>
+        <tr class="row-danger">
+          <td class="col-center"><strong>2070年</strong>（予測）</td>
+          <td class="col-center"><strong>4,529万人</strong></td>
+          <td class="col-center danger-cell"><strong>▲39.7%（約4割減）</strong></td>
+          <td class="col-center">臨界水準</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="table-source">出典：国立社会保障・人口問題研究所「日本の将来推計人口」令和5年推計（出生中位）</p>
+  </div>
+
+  <!-- 有効求人倍率 -->
+  <div class="section">
+    <h2 class="section-heading">図表2｜製造業主要5職種の有効求人倍率（2024年末）</h2>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th class="col-left" style="width:55%">職種</th>
+          <th class="col-center" style="width:22%">有効求人倍率</th>
+          <th class="col-center">逼迫度評価</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="row-danger">
+          <td>機械整備・修理従事者</td>
+          <td class="col-center danger-cell"><strong>4.45倍</strong></td>
+          <td class="col-center"><span class="badge-danger">壊滅的不足</span></td>
+        </tr>
+        <tr class="row-danger">
+          <td>製品製造・加工処理従事者（金属製品）</td>
+          <td class="col-center danger-cell"><strong>2.19倍</strong></td>
+          <td class="col-center"><span class="badge-danger">極めて深刻</span></td>
+        </tr>
+        <tr class="row-warn">
+          <td>生産設備制御・監視従事者（金属製品以外）</td>
+          <td class="col-center warn-cell"><strong>2.11倍</strong></td>
+          <td class="col-center"><span class="badge-warn">極めて深刻</span></td>
+        </tr>
+        <tr class="row-warn">
+          <td>製品検査従事者（金属製品以外）</td>
+          <td class="col-center warn-cell"><strong>1.88倍</strong></td>
+          <td class="col-center"><span class="badge-warn">著しい不足</span></td>
+        </tr>
+        <tr class="row-warn">
+          <td>製品製造・加工処理従事者（金属製品以外）</td>
+          <td class="col-center warn-cell"><strong>1.85倍</strong></td>
+          <td class="col-center"><span class="badge-warn">著しい不足</span></td>
+        </tr>
+        <tr>
+          <td>全職業平均（参考）</td>
+          <td class="col-center">約1.25倍</td>
+          <td class="col-center">—</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="table-source">出典：厚生労働省「一般職業紹介状況」2024年末時点</p>
+  </div>
+
+  <div class="section-visual">
+    <img src="images/p2_population.png" alt="人口減少インフォグラフィック：2020年→2040年→2070年の製造現場労働力推移" class="section-img">
+  </div>
+
+  <!-- 3つの強調数値 -->
+<!-- 【画像生成プロンプト推奨箇所: P2 人口減少インフォグラフィック】
+  - 目的: 図表1（生産年齢人口推移）の表を補完する視覚的インパクト
+  - 配置案: 表の右横または直下のアクセントビジュアル
+  - 適用パターン: パターンB（等間隔の3カード型・年代別）
+  [EN] Minimalist corporate infographic. Three evenly spaced white container cards arranged horizontally,
+  thin subtle borders (Pattern B layout), each representing a time period:
+  Left card (blue theme): 8 solid factory worker standing icons — full workforce (2020).
+  Center card (orange theme): 5 solid factory worker icons plus 3 faded ghost-outline worker icons — shrinking workforce (2040).
+  Right card (red theme): 3 solid factory worker icons, 5 empty ghost-outline worker icons — critical shortage (2070).
+  A bold red downward diagonal arrow spanning all three cards to indicate decline trend.
+  Clean white background, minimal thin arrows connecting cards.
+  3D flat vector style. NO text, NO typos.
+  [JP] ミニマリストな企業向けインフォグラフィック。パターンB（横並び等間隔3カード型・年代別）。
+  左カード（青系）：工場作業員の立ちアイコン8人・全員実線 → 現在（2020年）の労働力。
+  中央カード（オレンジ系）：実線の作業員5人＋ゴースト輪郭の作業員3人 → 減少中（2040年）。
+  右カード（赤系）：実線の作業員3人のみ、ゴースト輪郭の作業員5人 → 危機的不足（2070年）。
+  3枚のカードにまたがる太い赤い下向き斜め矢印。白背景、細い矢印でカード接続。
+  3Dフラットベクタースタイル。文字なし（NO text, NO typos）。
+-->
+  <p class="case-prompt">御社の工場でも、ここ数年で採用の難しさや熟練工の引退・技能断絶が増えていると感じていませんか？</p>
+
+  <div class="stat-grid">
+    <div class="stat-box stat-danger">
+      <div class="stat-num">309件</div>
+      <div class="stat-label">人手不足倒産（2024年度）</div>
+      <div class="stat-sub">前年比60%増・過去最多</div>
+    </div>
+    <div class="stat-box stat-danger">
+      <div class="stat-num">16兆円</div>
+      <div class="stat-label">人手不足による年間経済損失</div>
+      <div class="stat-sub">名目GDP比2.6%相当（日本総合研究所）</div>
+    </div>
+    <div class="stat-box stat-warn">
+      <div class="stat-num">86.5%</div>
+      <div class="stat-label">技能継承に問題ありと回答</div>
+      <div class="stat-sub">製造業事業所（経済産業省調査）</div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <span>出典：厚生労働省、国立社会保障・人口問題研究所（令和5年推計）、日本総合研究所</span>
+    <span class="page-num">2</span>
+  </div>
+
+</div><!-- /P2 -->
+
+
+<!-- ===== P3: 国際格差 ===== -->
+<div class="page">
+
+  <div class="page-header">
+    <div class="page-no">P3 / 7</div>
+    <h1>世界はAIで製造業を刷新している——日本は？</h1>
+    <p class="page-subtitle">国際格差：日本だけが出遅れている</p>
+  </div>
+
+  <!-- 国際比較表 -->
+  <div class="section">
+    <h2 class="section-heading">図表3｜製造業AI活用の国際比較（2024〜2026年）</h2>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th class="col-center" style="width:20%">国名</th>
+          <th class="col-center" style="width:26%">製造業AI活用率</th>
+          <th class="col-center" style="width:27%">生成AI個人利用率</th>
+          <th class="col-center">AI活用方針策定率</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="col-center">ドイツ</td>
+          <td class="col-center"><strong>79%</strong></td>
+          <td class="col-center">59.2%</td>
+          <td class="col-center">90%以上</td>
+        </tr>
+        <tr>
+          <td class="col-center">アメリカ</td>
+          <td class="col-center"><strong>64%</strong></td>
+          <td class="col-center">68.8%</td>
+          <td class="col-center">90%以上</td>
+        </tr>
+        <tr>
+          <td class="col-center">中国</td>
+          <td class="col-center">—</td>
+          <td class="col-center">81.2%</td>
+          <td class="col-center">90%以上</td>
+        </tr>
+        <tr class="row-japan">
+          <td class="col-center"><strong>日本</strong></td>
+          <td class="col-center danger-cell"><strong>50%</strong></td>
+          <td class="col-center danger-cell"><strong>26.7%</strong></td>
+          <td class="col-center danger-cell"><strong>34%（中小企業）</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="table-source">出典：スタンフォード大学HAI（AI Index Report 2026）、総務省情報通信白書2024、Google Cloud グローバル製造業調査</p>
+  </div>
+
+  <!-- AI投資額比較 -->
+  <div class="section">
+    <h2 class="section-heading">図表4｜AI累積民間投資額の比較（2013〜2024年）</h2>
+    <div class="size-grid">
+      <div class="size-row">
+        <div class="size-label">アメリカ</div>
+        <div class="size-bar-container">
+          <div class="size-track">
+            <div class="size-bar" style="width:100%"></div>
+          </div>
+          <span class="invest-pct">4,710億ドル（基準）</span>
+        </div>
+      </div>
+      <div class="size-row">
+        <div class="size-label">中国</div>
+        <div class="size-bar-container">
+          <div class="size-track">
+            <div class="size-bar" style="width:25.3%"></div>
+          </div>
+          <span class="invest-pct">1,190億ドル（25%）</span>
+        </div>
+      </div>
+      <div class="size-row">
+        <div class="size-label">英国</div>
+        <div class="size-bar-container">
+          <div class="size-track">
+            <div class="size-bar" style="width:5.9%"></div>
+          </div>
+          <span class="invest-pct">280億ドル（5.9%）</span>
+        </div>
+      </div>
+      <div class="size-row">
+        <div class="size-label">ドイツ</div>
+        <div class="size-bar-container">
+          <div class="size-track">
+            <div class="size-bar" style="width:2.8%"></div>
+          </div>
+          <span class="invest-pct">130億ドル（2.8%）</span>
+        </div>
+      </div>
+      <div class="size-row">
+        <div class="size-label" style="color:var(--danger);font-weight:700;">日本</div>
+        <div class="size-bar-container">
+          <div class="size-track">
+            <div class="size-bar size-bar-danger" style="width:1.3%"></div>
+          </div>
+          <span class="invest-pct invest-pct-danger">60億ドル（1.3%・米国の約78分の1）</span>
+        </div>
+      </div>
+    </div>
+    <p class="table-source">出典：スタンフォード大学HAI（AI Index Report 2026）</p>
+  </div>
+
+  <!-- 企業規模別AI導入率 -->
+  <div class="section">
+    <h2 class="section-heading">図表5｜日本・企業規模別AI導入率</h2>
+    <div class="size-grid">
+      <div class="size-row">
+        <div class="size-label">大企業</div>
+        <div class="size-bar-container">
+          <div class="size-track">
+            <div class="size-bar" style="width:43%"></div>
+          </div>
+          <span class="size-pct">43%</span>
+        </div>
+      </div>
+      <div class="size-row">
+        <div class="size-label">中小企業（全体）</div>
+        <div class="size-bar-container">
+          <div class="size-track">
+            <div class="size-bar" style="width:25%"></div>
+          </div>
+          <span class="size-pct">25%</span>
+        </div>
+      </div>
+      <div class="size-row">
+        <div class="size-label">従業員50人未満</div>
+        <div class="size-bar-container">
+          <div class="size-track">
+            <div class="size-bar size-bar-danger" style="width:5%"></div>
+          </div>
+          <span class="size-pct size-pct-danger">4〜5%</span>
+        </div>
+      </div>
+    </div>
+    <p class="table-source">出典：総務省情報通信白書、IPA AI白書、東京商工リサーチ</p>
+  </div>
+
+  <div class="section-visual">
+    <img src="images/p3_global.jpeg" alt="国際格差インフォグラフィック：ドイツ・米国（製造業AI先進）vs 日本（製造現場への導入の遅れ）の対比" class="section-img">
+  </div>
+
+  <!-- メッセージ -->
+<!-- 【画像生成プロンプト推奨箇所: P3 日本vs世界AI格差インフォグラフィック】
+  - 目的: 図表3（国際比較表）のデータを直感的に見せる国別対比ビジュアル
+  - 配置案: 国際比較表と企業規模別グラフの間、またはページ右側
+  - 適用パターン: パターンB（等間隔の3カード型・国別対比）
+  [EN] Minimalist corporate infographic. Three evenly spaced white container cards arranged horizontally,
+  thin subtle borders (Pattern B layout):
+  Left card (corporate blue, Germany): A large modern factory building with robotic arms visible through windows,
+  a tall upward-pointing bar/arrow beside it — thriving AI manufacturing.
+  Center card (corporate blue, USA): A similar large smart factory building, a slightly taller upward bar/arrow — leading AI adoption.
+  Right card (red, Japan): A smaller traditional factory building, a prominent bold red downward arrow beside it,
+  a warning triangle icon above — falling behind.
+  Clean white background, minimal thin arrows between cards, strong blue-vs-red color contrast.
+  Minimalist corporate infographic style. NO text, NO typos.
+  [JP] ミニマリストな企業向けインフォグラフィック。パターンB（横並び等間隔3カード型・国別対比）。
+  左カード（コーポレートブルー・ドイツ）：ロボットアームが見える大型モダン工場、高い上向き矢印 → AI先進国。
+  中央カード（コーポレートブルー・米国）：同様のスマート工場、さらに高い上向き矢印 → AI最先端。
+  右カード（赤・日本）：小ぶりな従来型工場、目立つ太い赤い下向き矢印、上部に警告三角アイコン → 遅れている。
+  白背景、細い矢印でカード接続、青×赤の強いカラーコントラスト。
+  ミニマリストコーポレートインフォグラフィックスタイル。文字なし（NO text, NO typos）。
+-->
+  <div class="message-box">
+    日本のものづくり技術は品質・精度・改善力において世界に誇れる水準——<br>
+    その<strong>技術力をAIで何倍にも引き出せる</strong>チャンスがあるにもかかわらず、活用している国に先を越されているのが現実です。<br>
+    この格差をそのままにすれば、10年後には製品コスト・品質・リードタイムのすべてで追いつけない差が生まれます。<br>
+    何もしないことこそが、最大のリスクです。
+  </div>
+
+  <p class="case-prompt">同業の競合他社が今どれくらいAIを活用しているか、把握できていますか？</p>
+
+  <div class="page-footer">
+    <span>出典：スタンフォード大学HAI（AI Index Report 2026）、総務省情報通信白書</span>
+    <span class="page-num">3</span>
+  </div>
+
+</div><!-- /P3 -->
+
+
+
+<!-- ===== P4: 実例 ===== -->
+<div class="page">
+
+  <div class="page-header">
+    <div class="page-no">P4 / 7</div>
+    <h1>AIは製造現場で何ができるか</h1>
+    <p class="page-subtitle">実例：国内中小製造業4社の実績</p>
+  </div>
+
+  <!-- 4社の事例カード -->
+  <div class="section">
+    <h2 class="section-heading">図表6｜国内中小製造業4社の実績</h2>
+    <div class="case-grid">
+
+      <div class="case-card">
+        <div class="case-header">
+          <span class="case-tag case-tag-iot">IoT稼働監視</span>
+          <span class="case-size">従業員約400名 ／ 自動車用エンジン部品</span>
+        </div>
+        <div class="case-company">旭鉄工株式会社（愛知県碧南市）</div>
+        <div class="case-row"><span class="case-label-danger">課題</span>各ラインの稼働実態がブラックボックス、数億円規模の設備投資が重圧</div>
+        <div class="case-row"><span class="case-label-primary">施策</span>安価な汎用センサーで稼働状況をリアルタイム可視化（自社開発IoT「iXOS」）</div>
+        <div class="case-result">
+          <span class="result-num">43%</span>
+          <span class="result-label">ライン生産個数向上<br>設備投資・工場増設を完全回避</span>
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-header">
+          <span class="case-tag case-tag-ai">技術ナレッジAI化</span>
+          <span class="case-size">中小企業 ／ 射出成形用金型</span>
+        </div>
+        <div class="case-company">株式会社IBUKI（山形県）</div>
+        <div class="case-row"><span class="case-label-danger">課題</span>熟練技術者の暗黙知が属人化し、若手への技能継承が断絶</div>
+        <div class="case-row"><span class="case-label-primary">施策</span>設計ノウハウをAIで形式知化し、若手でも検索・参照できる体制を構築</div>
+        <div class="case-result">
+          <span class="result-text-em">設計工数<br>大幅削減</span>
+          <span class="result-label">若手でも熟練工水準の対応が可能に<br>技能継承の断絶問題を解消</span>
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-header">
+          <span class="case-tag case-tag-auto">自動プログラミング</span>
+          <span class="case-size">中小企業 ／ アルミ切削加工</span>
+        </div>
+        <div class="case-company">ヒルトップ株式会社（京都府）</div>
+        <div class="case-row"><span class="case-label-danger">課題</span>職人の勘と経験に依存する属人化、量産下請け構造から脱却できない</div>
+        <div class="case-row"><span class="case-label-primary">施策</span>過去の加工データをDB化し、夜間は機械が自動でNCプログラムを実行</div>
+        <div class="case-result">
+          <span class="result-num">24時間</span>
+          <span class="result-label">無人稼働を実現<br>多品種微量生産で高収益体制を確立</span>
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-header">
+          <span class="case-tag case-tag-robot">ロボット統合</span>
+          <span class="case-size">従業員約90名 ／ 精密プラスチック成形</span>
+        </div>
+        <div class="case-company">株式会社土屋合成（群馬県富岡市）</div>
+        <div class="case-row"><span class="case-label-danger">課題</span>深刻な人手不足で夜間・休日の安定稼働が困難</div>
+        <div class="case-row"><span class="case-label-primary">施策</span>成形機・AGV（無人搬送車）・ロボット・IoT遠隔監視をシームレスに統合</div>
+        <div class="case-result">
+          <span class="result-num">365日</span>
+          <span class="result-label">無人稼働（暗闇稼働）を実現<br>圧倒的な品質安定性を獲得</span>
+        </div>
+      </div>
+
+    </div>
+    <p class="table-source">事例の数値は各社公表資料・経産省ものづくり白書等をもとに作成</p>
+    <p class="case-prompt">自社に当てはめたら——今この瞬間、最も手が付けられていない工程はどこでしょうか？</p>
+  </div>
+
+  <!-- 失敗しないための3原則 -->
+  <div class="section">
+    <h2 class="section-heading">失敗しないための3原則</h2>
+    <div class="principle-list">
+      <div class="principle-item">
+        <div class="principle-num">原則①</div>
+        <div class="principle-body">
+          <div class="principle-title">課題を一点に絞る</div>
+          <div class="principle-desc">「工場全体の効率化」は失敗のもと。最大のボトルネック1点に投資し、小さな成功体験を積んでから他工程へ展開する。</div>
+        </div>
+      </div>
+      <div class="principle-item">
+        <div class="principle-num">原則②</div>
+        <div class="principle-body">
+          <div class="principle-title">データの質を先に整える</div>
+          <div class="principle-desc">AIの精度はデータの質で決まる。照明・固定治具・撮影環境など物理的な整備を、ソフトウェア開発より先に行う。</div>
+        </div>
+      </div>
+      <div class="principle-item">
+        <div class="principle-num">原則③</div>
+        <div class="principle-body">
+          <div class="principle-title">現場の人を最初から巻き込む</div>
+          <div class="principle-desc">トップダウンだけでは現場に拒否される。設計段階から担当者を参加させ、「自分たちのツール」という当事者意識を作る。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- M8: 画像検査AI実装イメージ -->
+  <div class="section">
+    <h2 class="section-heading">実装事例｜画像検査AIの仕組みとコスト</h2>
+    <div class="section-visual">
+      <img src="images/p4_before_after.jpeg" alt="AI導入ビフォーアフター：人手による目視検査（不良見逃しリスク）→ 画像検査AI（タブレットでOK/NG即時判定）" class="section-img">
+    </div>
+    <div class="section-visual">
+      <img src="images/p4_ai_flow.jpeg" alt="画像検査AIフロー図：①カメラ撮影→②AI学習・処理→③タブレットでOK/NG判定表示" class="section-img">
+    </div>
+<!-- 【画像生成プロンプト推奨箇所: P4 画像検査AI フロー図】
+  - 目的: AI検査フロー（撮影→学習処理→判定表示）を3ステップで一目で伝える
+  - 配置案: 実装事例フロー図の上部または右側
+  - 適用パターン: パターンB（等間隔の3カード型・プロセスフロー）
+  [EN] Minimalist corporate infographic. Three evenly spaced white container cards arranged horizontally,
+  thin subtle borders, connected by minimal thin bold arrows (Pattern B layout):
+  Left card (Step 1 — Capture): An industrial camera mounted on a metal stand above a factory conveyor belt,
+  a small metal part passing directly beneath the camera lens.
+  Center card (Step 2 — Learn & Process): A server tower and a laptop computer side by side,
+  green processing lines flowing into the server. A gear icon above to indicate processing.
+  Right card (Step 3 — Display): A factory worker in work uniform holding a tablet/iPad,
+  the screen showing a large green checkmark on the left half (OK) and a large red X on the right half (NG).
+  Clean white background, corporate blue and green accents, bold horizontal arrows between cards.
+  3D flat vector style. NO text, NO typos.
+  [JP] ミニマリストな企業向けインフォグラフィック。パターンB（横並び等間隔3カード型・プロセスフロー）。
+  左カード（ステップ1・撮影）：コンベアベルト上に設置された産業用カメラ、レンズ直下に金属部品が流れている。
+  中央カード（ステップ2・学習・処理）：サーバータワーとラップトップが並び、緑の処理ラインがサーバーに流入。上部に歯車アイコン。
+  右カード（ステップ3・表示）：作業着の工場作業員がタブレット/iPadを手に持ち、
+  画面左に大きな緑のチェックマーク（OK）、画面右に大きな赤いバツ印（NG）が表示されている。
+  白背景、コーポレートブルー・緑アクセント、太い横方向矢印でカード接続。
+  3Dフラットベクタースタイル。文字なし（NO text, NO typos）。
+-->
+    <div class="ai-inspect-grid">
+      <div>
+        <div class="ai-inspect-sub">実装の4ステップ</div>
+        <div class="ai-flow-list">
+          <div class="ai-flow-item"><span class="ai-flow-num">①</span><span>不良品・良品の画像を収集（数百枚〜）</span></div>
+          <div class="ai-flow-item"><span class="ai-flow-num">②</span><span>AIに不良・良品の見分け方を学習させる</span></div>
+          <div class="ai-flow-item"><span class="ai-flow-num">③</span><span>学習済みAIを工場内コンピュータに設置し常時稼働</span></div>
+          <div class="ai-flow-item"><span class="ai-flow-num">④</span><span>検査結果を作業画面にリアルタイム表示</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="ai-inspect-sub">生成AI API との費用比較</div>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th class="col-left" style="width:32%">比較項目</th>
+              <th class="col-center">生成AI API（ChatGPT等）</th>
+              <th class="col-center">画像検査AI（自社実装型）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>費用体系</td>
+              <td class="col-center danger-cell">使うたびに課金（従量制）</td>
+              <td class="col-center success-cell">インフラ固定費のみ</td>
+            </tr>
+            <tr>
+              <td>大量検査時</td>
+              <td class="col-center danger-cell">検査数×コスト増</td>
+              <td class="col-center success-cell">何万件でも費用増なし</td>
+            </tr>
+            <tr>
+              <td>工場内閉鎖網</td>
+              <td class="col-center danger-cell">外部API通信が必要</td>
+              <td class="col-center success-cell">工場内のみで完結</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="table-source ai-inspect-benefit">外部APIに画像を送信しないため機密情報の社外流出リスクがゼロ。通信障害の影響も受けません。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <span>出典：経産省ものづくり白書、中小企業庁、各社公表資料</span>
+    <span class="page-num">4</span>
+  </div>
+
+</div><!-- /P4 -->
+
+
+<!-- ===== P5: 実践 ===== -->
+<div class="page">
+
+  <div class="page-header">
+    <div class="page-no">P5 / 7</div>
+    <h1>何から始めればいいか</h1>
+    <p class="page-subtitle">実践：スモールスタートの4ステップ</p>
+  </div>
+
+  <!-- 4ステップフロー -->
+  <div class="section-visual">
+    <img src="images/p5_roadmap.jpeg" alt="3ヶ月ロードマップ：研修→ツール導入→社内AI開発→継続顧問の4マイルストーン" class="section-img">
+  </div>
+  <div class="section">
+    <h2 class="section-heading">スモールスタートの4ステップ</h2>
+    <div class="step-flow">
+
+      <div class="step-item">
+        <div class="step-num">①</div>
+        <div class="step-body">
+          <div class="step-title">AIリテラシー研修</div>
+          <div class="step-desc">AIの基礎と業務活用のイメージを全社員に共有する</div>
+          <div class="step-cost">2〜15万円<br>半日〜2日間</div>
+        </div>
+      </div>
+
+      <div class="step-arrow">▶</div>
+
+      <div class="step-item">
+        <div class="step-num">②</div>
+        <div class="step-body">
+          <div class="step-title">ツール導入支援</div>
+          <div class="step-desc">ChatGPT等の初期設定と業務フローへの組み込みを支援</div>
+          <div class="step-cost">3〜15万円<br>2日〜2週間</div>
+        </div>
+      </div>
+
+      <div class="step-arrow">▶</div>
+
+      <div class="step-item">
+        <div class="step-num">③</div>
+        <div class="step-body">
+          <div class="step-title">社内AIツール開発</div>
+          <div class="step-desc">FAQ Bot・帳票自動化など現場固有のツールを開発</div>
+          <div class="step-cost">15〜50万円<br>2週間〜1.5ヶ月</div>
+        </div>
+      </div>
+
+      <div class="step-arrow">▶</div>
+
+      <div class="step-item">
+        <div class="step-num">④</div>
+        <div class="step-body">
+          <div class="step-title">継続AI顧問</div>
+          <div class="step-desc">月次ミーティングと利活用アドバイスでAI定着を支援</div>
+          <div class="step-cost">5〜20万円<br>月次契約</div>
+        </div>
+      </div>
+
+    </div>
+    <p class="table-source">価格はフリーランス・個人事業主としての参考相場（補助金適用前）</p>
+  </div>
+
+  <!-- 6つのチェックポイント -->
+  <div class="section">
+    <h2 class="section-heading">図表7｜導入前に確認すべき6つのチェックポイント</h2>
+    <div class="checklist">
+
+      <div class="check-item">
+        <span class="check-badge">① 構想</span>
+        <div class="check-text"><strong>解決したい課題が数値で表現できるか</strong>——「〇〇工程の停止時間を月〇時間に減らす」と言えるか</div>
+      </div>
+
+      <div class="check-item">
+        <span class="check-badge">② 役割</span>
+        <div class="check-text"><strong>AIと人間の役割分担が決まっているか</strong>——「AIが候補を提示・人間が最終判断」の協働フローが設計されているか</div>
+      </div>
+
+      <div class="check-item">
+        <span class="check-badge">③ データ</span>
+        <div class="check-text"><strong>学習に使えるデータが揃っているか</strong>——画像検査なら、ピントと照明が一定の不良品画像が数百枚以上あるか</div>
+      </div>
+
+      <div class="check-item">
+        <span class="check-badge">④ 環境</span>
+        <div class="check-text"><strong>撮影・測定環境が安定しているか</strong>——カメラの振動・外光変化を防ぐ照明・治具などの物理的な対策があるか</div>
+      </div>
+
+      <div class="check-item">
+        <span class="check-badge">⑤ 現場</span>
+        <div class="check-text"><strong>現場スタッフへの説明体制があるか</strong>——操作が直感的で、ITが苦手な作業員でも迷わず使える設計になっているか</div>
+      </div>
+
+      <div class="check-item">
+        <span class="check-badge">⑥ 財務</span>
+        <div class="check-text"><strong>3〜5年での投資回収計画があるか</strong>——省人化・品質改善効果で回収できるか。活用できる補助金は確認したか</div>
+      </div>
+
+    </div>
+    <p class="checklist-note">チェックできない項目があっても問題ありません。データ整備・撮影環境の設計から現場スタッフへの説明体制まで、いずれの項目でも整備段階からご支援可能です。</p>
+    <p class="case-prompt">この6項目のうち、今すぐ「はい」と答えられる項目はいくつありますか？</p>
+  </div>
+
+  <div class="page-footer">
+    <span>出典：経産省・中小企業庁、IPA AI白書、各種AI導入支援実績をもとに作成</span>
+    <span class="page-num">5</span>
+  </div>
+
+</div><!-- /P5 -->
+
+
+
+<!-- ===== P6: コスト・補助金 ===== -->
+<div class="page">
+
+  <div class="page-header">
+    <div class="page-no">P6 / 7</div>
+    <h1>デジタル化・AI導入補助金2026を活用する</h1>
+    <p class="page-subtitle">コスト：補助金で実質負担を最小化</p>
+  </div>
+
+  <!-- 補助金概要表 -->
+  <div class="section">
+    <h2 class="section-heading">図表8｜活用できる主な公的支援制度（2026年度）</h2>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th class="col-left" style="width:38%">制度名</th>
+          <th class="col-center" style="width:26%">補助上限額・下限額</th>
+          <th class="col-center" style="width:16%">補助率</th>
+          <th class="col-left">主な対象経費</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="row-base">
+          <td><strong>デジタル化・AI導入補助金2026</strong>（通常枠 1プロセス以上）</td>
+          <td class="col-center">5万円〜150万円未満</td>
+          <td class="col-center warn-cell"><strong>1/2〜2/3</strong></td>
+          <td>ソフトウェア費・クラウド利用料・コンサル費・保守費（最大2年分）</td>
+        </tr>
+        <tr>
+          <td><strong>デジタル化・AI導入補助金2026</strong>（通常枠 4プロセス以上）</td>
+          <td class="col-center">150万円〜450万円以下</td>
+          <td class="col-center warn-cell"><strong>1/2〜2/3</strong></td>
+          <td>通常枠と同様（賃上げ計画策定が必須）</td>
+        </tr>
+        <tr>
+          <td><strong>人材開発支援助成金</strong>（事業展開等リスキリング支援）</td>
+          <td class="col-center">上限なし（経費比例）</td>
+          <td class="col-center warn-cell"><strong>75〜80%</strong></td>
+          <td>外部講師費・教材費（10時間以上の研修）＋受講中の賃金助成1,000円/時間</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="table-source">出典：中小企業庁・経産省「デジタル化・AI導入補助金2026公募要領」、厚生労働省「人材開発支援助成金案内」</p>
+  </div>
+
+  <!-- コスト試算表 -->
+  <div class="section-visual">
+    <img src="images/p6_cost.jpeg" alt="補助金活用コスト比較：総額50万円→補助金で30〜36万円カット→実質自己負担14〜20万円" class="section-img">
+  </div>
+  <div class="section">
+    <h2 class="section-heading">図表9｜50万円パッケージの補助金活用試算</h2>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th class="col-left" style="width:28%">サービス内容</th>
+          <th class="col-center" style="width:14%">本来費用</th>
+          <th class="col-left" style="width:36%">活用する支援制度</th>
+          <th class="col-center">実質自己負担</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>社内向けAIツール開発</td>
+          <td class="col-center">300,000円</td>
+          <td>デジタル化・AI導入補助金2026（通常枠/1プロセス）<br><span style="font-size:6.5pt;color:var(--gray)">補助額：150,000〜200,000円</span></td>
+          <td class="col-center warn-cell"><strong>10〜15万円</strong></td>
+        </tr>
+        <tr>
+          <td>導入レクチャー・研修</td>
+          <td class="col-center">200,000円</td>
+          <td>人材開発支援助成金（リスキリング支援コース）<br><span style="font-size:6.5pt;color:var(--gray)">助成額：150,000〜160,000円</span></td>
+          <td class="col-center warn-cell"><strong>4〜5万円</strong></td>
+        </tr>
+        <tr class="row-base">
+          <td><strong>合計</strong></td>
+          <td class="col-center"><strong>500,000円</strong></td>
+          <td style="color:var(--gray);font-size:7.5pt">補助・助成合計：300,000〜360,000円</td>
+          <td class="col-center danger-cell"><strong>14〜20万円</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="table-source">※補助率・助成率は要件達成状況により変動します。</p>
+  </div>
+
+  <!-- 申請スケジュール + 申請の流れ -->
+  <div class="section subsidy-two-col">
+
+    <div>
+      <h2 class="section-heading">2026年度 申請締切</h2>
+      <div class="deadline-list">
+        <div class="deadline-item deadline-passed">
+          <span class="deadline-label">1次</span>
+          <span class="deadline-date">2026年5月12日</span>
+          <span class="deadline-status">受付終了</span>
+        </div>
+        <div class="deadline-item deadline-near">
+          <span class="deadline-label">2次</span>
+          <span class="deadline-date"><strong>2026年6月15日</strong></span>
+          <span class="deadline-status deadline-status-near">受付中</span>
+        </div>
+        <div class="deadline-item">
+          <span class="deadline-label">3次</span>
+          <span class="deadline-date">2026年7月21日</span>
+          <span class="deadline-status">予定</span>
+        </div>
+        <div class="deadline-item">
+          <span class="deadline-label">4次</span>
+          <span class="deadline-date">2026年8月25日</span>
+          <span class="deadline-status">予定</span>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <h2 class="section-heading">申請の流れ（5ステップ）</h2>
+      <div class="subsidy-flow">
+        <div class="subsidy-step">
+          <div class="subsidy-step-num">①</div>
+          <div class="subsidy-step-body">
+            <div class="subsidy-step-title">GビズIDプライム取得</div>
+            <div class="subsidy-step-desc">取得まで1〜2週間。最初に着手すること</div>
+          </div>
+        </div>
+        <div class="subsidy-step">
+          <div class="subsidy-step-num">②</div>
+          <div class="subsidy-step-body">
+            <div class="subsidy-step-title">SECURITY ACTION宣言</div>
+            <div class="subsidy-step-desc">「★」または「★★」を宣言（約1週間）</div>
+          </div>
+        </div>
+        <div class="subsidy-step">
+          <div class="subsidy-step-num">③</div>
+          <div class="subsidy-step-body">
+            <div class="subsidy-step-title">みらデジ経営チェック実施</div>
+            <div class="subsidy-step-desc">「みらデジ」ポータルにて経営チェック診断を完了させる</div>
+          </div>
+        </div>
+        <div class="subsidy-step">
+          <div class="subsidy-step-num">④</div>
+          <div class="subsidy-step-body">
+            <div class="subsidy-step-title">事業計画策定・電子申請</div>
+            <div class="subsidy-step-desc">IT導入支援事業者と共同でJ-Grantsで申請</div>
+          </div>
+        </div>
+        <div class="subsidy-step">
+          <div class="subsidy-step-num">⑤</div>
+          <div class="subsidy-step-body">
+            <div class="subsidy-step-title">交付決定後に発注・支払い</div>
+            <div class="subsidy-step-desc">交付決定の通知を受けてから発注・契約・支払いを実施</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /subsidy-two-col -->
+
+  <!-- 注意書き -->
+  <div class="caution-box">
+    <span class="caution-icon">⚠</span>
+    <div class="caution-text">
+      <strong>重要：交付決定前の発注・支払いは補助対象外です。</strong>
+      申請はIT導入支援事業者との共同申請が必須となります。申請サポートも含めてご相談ください。
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <span>出典：中小企業庁・経産省（デジタル化・AI導入補助金2026公募要領）、厚生労働省</span>
+    <span class="page-num">6</span>
+  </div>
+
+</div><!-- /P6 -->
+
+
+<!-- ===== P7: サービス紹介 ===== -->
+<div class="page">
+
+  <div class="page-header">
+    <div class="page-no">P7 / 7</div>
+    <h1>製造現場を知るAI専門家が伴走します</h1>
+    <p class="page-subtitle">サービス紹介：相談・お問い合わせ</p>
+  </div>
+
+  <!-- 自己紹介 + 強み3点 -->
+  <div class="section">
+<!-- 【画像生成プロンプト推奨箇所: P7 提供者プロフィール用 顔写真代替イメージ】
+  - 目的: 「品質管理実務5年以上×AI専門エンジニア」という人物像を視覚で伝える
+  - 配置案: プロフィールカードの左側アイコン枠（実際の顔写真が用意できない場合の代替）
+  - 適用パターン: 単体ポートレート（A/B/Cパターン非適用）
+  [EN] A professional portrait-style illustration of a young Japanese male engineer in his late 20s.
+  He wears a light blue work uniform with safety glasses hanging around his neck.
+  He holds a tablet/iPad in his right hand, the screen showing a simple bar chart dashboard.
+  A factory floor with machines and robot arms visible in the soft-focus background.
+  Confident, approachable expression with a slight smile. Square crop, suitable for a business profile card.
+  3D flat vector style. NO text, NO typos.
+  [JP] 20代後半の若い日本人男性エンジニアのプロフェッショナルなポートレートイラスト。
+  水色の作業着を着て首に安全メガネをかけ、右手にシンプルな棒グラフダッシュボードが表示されたタブレット/iPadを持っている。
+  背景はソフトフォーカスの工場フロア（機械とロボットアーム）。
+  自信に満ちた親しみやすい表情・微笑み。正方形クロップ、ビジネスプロフィールカードに適した構図。
+  3Dフラットベクタースタイル。文字なし（NO text, NO typos）。
+-->
+    <div class="profile-intro">
+      <div class="profile-label">提供者プロフィール</div>
+      <div class="profile-title">品質管理実務5年以上 × IT・AI専門エンジニア</div>
+    </div>
+    <div class="strength-grid">
+      <div class="strength-card">
+        <div class="strength-num">強み①</div>
+        <div class="strength-title">現場データの問題を見抜く力</div>
+        <div class="strength-desc">何を揃えればAIが動くかが分かる。センサーのばらつき・帳票のフォーマット崩れなど現場特有のデータ問題を即座に特定し、整備できます。<strong>「データが揃ってから相談を」とお待たせしません——データ整備の段階から一緒に設計します。</strong></div>
+      </div>
+      <div class="strength-card">
+        <div class="strength-num">強み②</div>
+        <div class="strength-title">小さく始めて確実に成果を出す設計力</div>
+        <div class="strength-desc">最大のボトルネック1点に集中し、投資回収できる最小スコープから着手。失敗しない段階的な展開計画を策定します</div>
+      </div>
+      <div class="strength-card">
+        <div class="strength-num">強み③</div>
+        <div class="strength-title">大手の1/10コスト・最短1週間納品</div>
+        <div class="strength-desc">大手SIerは要件定義だけで3ヶ月以上かかりますが、当サービスは最短1〜2週間でプロトタイプを納品。仕様変更にも週単位で対応します</div>
+      </div>
+      <div class="strength-card">
+        <div class="strength-num">強み④</div>
+        <div class="strength-title">現場の痛みを知る提案力</div>
+        <div class="strength-desc">実際の作業者として現場に立ってきた経験があります。「導入されたが使われなくなったツール」を見てきたからこそ、現場スタッフに嫌われない設計ができます</div>
+      </div>
+    </div>
+    <div class="service-add-note">
+      <span class="service-add-label">＋対応サービス</span>
+      コーポレートサイト・採用サイト制作も承ります（設計・デザイン〜公開まで一貫対応）
+    </div>
+  </div>
+
+  <!-- 大手との比較表 -->
+  <div class="section">
+    <h2 class="section-heading">図表10｜大手SIer・コンサルとの比較</h2>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th class="col-left" style="width:28%">比較項目</th>
+          <th class="col-center" style="width:36%">大手SIer・総合コンサル</th>
+          <th class="col-center" style="width:36%">当サービス</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>価格帯</strong></td>
+          <td class="col-center danger-cell">月額150万〜220万円以上<br>年間数千万〜数億円</td>
+          <td class="col-center success-cell">スポット3万〜50万円<br>顧問5万〜20万円/月</td>
+        </tr>
+        <tr>
+          <td><strong>最短納期</strong></td>
+          <td class="col-center danger-cell">要件定義だけで3ヶ月〜半年</td>
+          <td class="col-center success-cell">最短1〜2週間<br>仕様変更に週単位で対応</td>
+        </tr>
+        <tr>
+          <td><strong>補助金申請サポート</strong></td>
+          <td class="col-center danger-cell">別途費用（コンサル依頼が必要）</td>
+          <td class="col-center success-cell">申請サポートまで一貫対応</td>
+        </tr>
+        <tr>
+          <td><strong>現場・製造業の理解</strong></td>
+          <td class="col-center">業務プロセスの棚卸しは別途依頼が必要</td>
+          <td class="col-center success-cell">品質管理5年の実務経験で即対応</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 相談から導入の流れ -->
+  <div class="section">
+    <h2 class="section-heading">相談から導入・定着までの流れ</h2>
+    <div class="onboarding-flow">
+      <div class="onboarding-step">
+        <div class="onboarding-num">①</div>
+        <div class="onboarding-body">
+          <div class="onboarding-title">無料ヒアリング（1時間）</div>
+          <div class="onboarding-desc">現在の課題・データ状況・ご予算を確認します。オンライン・訪問どちらも対応</div>
+        </div>
+      </div>
+      <div class="onboarding-arrow">▶</div>
+      <div class="onboarding-step">
+        <div class="onboarding-num">②</div>
+        <div class="onboarding-body">
+          <div class="onboarding-title">現場ヒアリング／現場訪問</div>
+          <div class="onboarding-desc">実際の作業フロー・データ環境・現場の状況を直接確認します</div>
+        </div>
+      </div>
+      <div class="onboarding-arrow">▶</div>
+      <div class="onboarding-step">
+        <div class="onboarding-num">③</div>
+        <div class="onboarding-body">
+          <div class="onboarding-title">現場診断・提案書提出</div>
+          <div class="onboarding-desc">具体的な導入プランと費用見積を提示します</div>
+        </div>
+      </div>
+      <div class="onboarding-arrow">▶</div>
+      <div class="onboarding-step">
+        <div class="onboarding-num">④</div>
+        <div class="onboarding-body">
+          <div class="onboarding-title">導入・伴走サポート</div>
+          <div class="onboarding-desc">開発・導入後も継続フォロー。現場スタッフへの教育・定着支援まで対応します</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- お問い合わせ先 -->
+  <div class="contact-box">
+    <div class="contact-label">お問い合わせ・無料ヒアリングのご予約</div>
+    <div class="contact-value">sena.dx.mikawa@gmail.com</div>
+    <div class="contact-note">まずは現状のご相談だけでも構いません。お気軽にご連絡ください。</div>
+  </div>
+
+  <div class="page-footer">
+    <span>本資料に記載の価格・補助金情報は参考値です。最新情報は各省庁・実施機関のウェブサイトをご確認ください。</span>
+    <span class="page-num">7</span>
+  </div>
+
+</div><!-- /P7 -->
+
+</body>
+</html>

@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI活用 安全運用ガイド — 製造業向け</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== ページ1: 不安解消 + 5原則 ===== -->
+  <section class="page">
+
+    <header class="page-header">
+      <h1>製造業のための AI活用 安全運用ガイド</h1>
+      <p class="subtitle">〜「禁止」より「ポカヨケ」で守る 5 原則〜</p>
+      <p class="version">Ver. 1.0 ／ 2026年5月</p>
+    </header>
+
+    <div class="lead-box">
+      <ul>
+        <li>AIは「使わせない」のではなく「正しい運用」で安全に使えます</li>
+        <li>情報漏洩リスクの大半は「ツール」ではなく「運用」で防げます</li>
+        <li>品質管理 5 年 × AI 開発の現場視点で「5 つの原則」をまとめました</li>
+      </ul>
+      <blockquote class="ipa-quote">
+        「組織における生成AIの『漠然とした不安感』を払拭し、セキュリティリスクとリスク対策を具体化することで、安全な導入と運用を促進する」
+        <cite>— IPA（情報処理推進機構）テキスト生成AI 導入・運用ガイドライン, 2024年7月</cite>
+      </blockquote>
+    </div>
+
+    <div class="two-col">
+
+      <!-- 左カラム: 経営者の3つの不安 -->
+      <div class="qa-section">
+        <h2>経営者の「3 つの不安」への回答</h2>
+
+        <div class="qa-item">
+          <p class="question">Q1. AIに入れた情報は学習に使われるのでは？</p>
+          <p class="answer">
+            法人プラン（ChatGPT Enterprise / Team、API 利用）は、入力データを学習に使用しないことが契約で明記されています。「無料版と同じリスク」は当てはまりません。
+          </p>
+        </div>
+
+        <div class="qa-item">
+          <p class="question">Q2. うっかり機密や図面を流してしまうのでは？</p>
+          <p class="answer">
+            「入れてはいけない情報リスト」（→ 2枚目）を社内に周知するだけで、リスクの大半を防げます。ルールは本ガイドをそのまま使えます。
+          </p>
+        </div>
+
+        <div class="qa-item">
+          <p class="question">Q3. 小さな会社にルール整備は無理では？</p>
+          <p class="answer">
+            日本ディープラーニング協会（JDLA）が無料のガイドライン雛形を公開しており、どの企業でも流用可能です。本ガイドの 5 原則は、その雛形のエッセンスを製造業向けに翻訳したものです。
+          </p>
+        </div>
+      </div>
+
+      <!-- 右カラム: 5原則 -->
+      <div class="principles-section">
+        <h2>製造業のための「5 つの安全運用原則」</h2>
+
+        <div class="principle-card">
+          <div class="badge">原則 1</div>
+          <div class="content">
+            <p class="term">ポカヨケ（ホワイトリスト）</p>
+            <p class="desc">使ってよい AI を限定し、それ以外は使わない</p>
+          </div>
+        </div>
+
+        <div class="principle-card">
+          <div class="badge">原則 2</div>
+          <div class="content">
+            <p class="term">源流対策（入力ルール）</p>
+            <p class="desc">入れてはいけない情報を 3 カテゴリで定義する（→ 2枚目）</p>
+          </div>
+        </div>
+
+        <div class="principle-card">
+          <div class="badge">原則 3</div>
+          <div class="content">
+            <p class="term">最終検査（出力チェック）</p>
+            <p class="desc">AIの出力は必ず人が確認してから使う</p>
+          </div>
+        </div>
+
+        <div class="principle-card">
+          <div class="badge">原則 4</div>
+          <div class="content">
+            <p class="term">トレーサビリティ（ログ管理）</p>
+            <p class="desc">利用記録を月 1 回、責任者が確認する</p>
+          </div>
+        </div>
+
+        <div class="principle-card">
+          <div class="badge">原則 5</div>
+          <div class="content">
+            <p class="term">PDCA（定期見直し）</p>
+            <p class="desc">月 1 回 10 分でルールを見直し、現場に合わせ続ける</p>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /.two-col -->
+
+    <footer class="page-footer">
+      <span>作成: 有川 瀬名（製造業×ITエンジニア）｜ Ver. 1.0 ｜ 2026年5月</span>
+      <span class="cta-contact">30 分無料相談受付中: sena.dx.mikawa@gmail.com</span>
+    </footer>
+
+  </section>
+  <!-- ===== /ページ1 ===== -->
+
+
+  <!-- ===== ページ2: 製造業特化リスト + 根拠 ===== -->
+  <section class="page">
+
+    <header class="page2-header">
+      <h1>製造業の現場で「入れてはいけない情報」3 カテゴリ</h1>
+      <p class="subtitle">〜 この 3 つを守るだけで、リスクを大幅に下げられます〜</p>
+    </header>
+
+    <!-- リスク解消ボックス -->
+    <div class="risk-insight-box">
+      <p class="risk-insight-title">💡 「企業プランで学習されない」のは本当です。それでも残る3つのリスクは「運用の工夫」で消せます</p>
+      <div class="risk-items">
+        <div class="risk-item">
+          <p class="risk-label">① アカウント乗っ取り <span class="risk-tag">（パスワード漏洩で過去の入力履歴が第三者に見られるリスク）</span></p>
+          <p class="risk-solution">→ 多要素認証の設定 ＋ 月1回のログイン履歴確認で防止 <span class="risk-example">（ある自動車部品メーカーの実装例）</span></p>
+        </div>
+        <div class="risk-item">
+          <p class="risk-label">② 個人アカウントへの誤投入 <span class="risk-tag">（社員が私用の無料アカウントで業務情報を送信するリスク）</span></p>
+          <p class="risk-solution">→ 業務AI用ブラウザを会社支給し、個人AIとは物理的に分離 <span class="risk-example">（ある精密加工業の実装例）</span></p>
+        </div>
+        <div class="risk-item">
+          <p class="risk-label">③ 取引先名の漏洩 <span class="risk-tag">（入力した取引先名がキャッシュに残るNDA違反リスク）</span></p>
+          <p class="risk-solution">→ 取引先を社内コード（A社 / B社）で統一し、AI入力時も同じコードを使用 <span class="risk-example">（ある電子部品メーカーの実装例）</span></p>
+        </div>
+      </div>
+      <p class="risk-conclusion">→ 「禁止」ではなく「運用」で守るのが正解。以下の3カテゴリがその具体策です</p>
+    </div>
+
+    <!-- カテゴリA -->
+    <div class="category-card cat-a">
+      <div class="cat-header">
+        <span class="cat-icon">⚙️</span>
+        <p class="cat-title">カテゴリ A — 製品・技術情報</p>
+      </div>
+      <p class="forbidden-label">入力禁止:</p>
+      <ul>
+        <li>図面（CAD / PDF）、仕様書、製造条件、検査基準</li>
+        <li>ノウハウ手順書、不良対策の履歴・ナレッジ</li>
+      </ul>
+      <div class="safe-alt">
+        <strong>安全な代替方法:</strong> AIに渡す際は「業界一般の話」に抽象化してください。<br>
+        例 ❌「うちの○○検査装置で異音が出ているので、原因と対策を教えて」<br>
+        → ✅「製造業の検査装置で異音が出る場合の、一般的な原因と対策を教えて」
+      </div>
+    </div>
+
+    <!-- カテゴリB -->
+    <div class="category-card cat-b">
+      <div class="cat-header">
+        <span class="cat-icon">📋</span>
+        <p class="cat-title">カテゴリ B — 取引・原価情報</p>
+      </div>
+      <p class="forbidden-label">入力禁止:</p>
+      <ul>
+        <li>取引先名・納入先名、見積書、原価計算データ</li>
+        <li>受発注データ、納期情報、契約条件</li>
+      </ul>
+      <div class="safe-alt">
+        <strong>安全な代替方法:</strong> 数値はダミーに置換、社名は「A 社」と匿名化してから入力してください。
+      </div>
+    </div>
+
+    <!-- カテゴリC -->
+    <div class="category-card cat-c">
+      <div class="cat-header">
+        <span class="cat-icon">👤</span>
+        <p class="cat-title">カテゴリ C — 個人・組織情報</p>
+      </div>
+      <p class="forbidden-label">入力禁止:</p>
+      <ul>
+        <li>従業員氏名・人事情報・給与データ</li>
+        <li>顧客の個人情報、社内連絡先・組織図</li>
+      </ul>
+      <div class="safe-alt">
+        <strong>安全な代替方法:</strong> 役職と属性のみで表現してください。<br>
+        例 ❌「田中さん（製造課）が…」→ ✅「30代男性・製造課の担当者が…」
+      </div>
+    </div>
+
+    <!-- 公的指針クレジット -->
+    <div class="compliance-note">
+      <p class="compliance-title">本ガイドは以下の公的指針に準拠しています</p>
+      <p>・経産省・総務省「AI事業者ガイドライン」第1.2版（2026年3月31日）</p>
+      <p>・IPA「テキスト生成AI 導入・運用ガイドライン」（2024年7月）</p>
+      <p>・JDLA「生成AI 利用ガイドライン」第1.1版（2023年10月）</p>
+      <p>・東京商工会議所「中小企業のための生成AI活用入門ガイド」</p>
+      <p class="compliance-note-footer">※ 2026年5月時点で、いずれも最新版です（公的ガイドラインは2〜3年単位での改訂が一般的です）</p>
+    </div>
+
+    <!-- CTAボックス -->
+    <div class="cta-box">
+      <p class="cta-headline">「うちの場合、どこから始めればいい？」</p>
+      <p class="cta-body">
+        現場を知るエンジニアが、御社の状況に合わせて<br>
+        30 分の無料 DX 診断を実施しています。
+      </p>
+      <a class="cta-button" href="#">お気軽にご相談ください →</a>
+      <p class="cta-contact">連絡先: sena.dx.mikawa@gmail.com</p>
+    </div>
+
+    <footer class="page2-footer">
+      作成: 有川 瀬名（製造業×ITエンジニア）｜ Ver. 1.0 ｜ 2026年5月
+    </footer>
+
+  </section>
+  <!-- ===== /ページ2 ===== -->
+
+
+  <!-- ===== ページ3: 実在インシデント + プラットフォーム比較 ===== -->
+  <section class="page">
+
+    <header class="page3-header">
+      <h1>実際に起きた漏洩事例と、企業プラン選定の指針</h1>
+      <p class="subtitle">危機感ではなく、根拠で判断するための1ページ</p>
+    </header>
+
+    <!-- インシデント3カード -->
+    <div class="incident-grid">
+
+      <div class="incident-card">
+        <div class="incident-no">事例 1</div>
+        <p class="incident-title">ソースコード流出</p>
+        <p class="incident-meta">ある大手電子メーカー ／ 2023年春</p>
+        <p class="incident-route"><span class="route-label">経路:</span> 従業員が個人プランのAIサービスに機密ソースコードを入力し、学習データとして利用された</p>
+        <p class="incident-lesson"><span class="lesson-label">教訓:</span> 法人プラン（入力内容をAIの学習に使わない契約）への移行が必須。個人アカウントの業務利用を禁止する</p>
+      </div>
+
+      <div class="incident-card">
+        <div class="incident-no">事例 2</div>
+        <p class="incident-title">AIサービス提供会社側の障害</p>
+        <p class="incident-meta">OpenAI ChatGPT ／ 2023年3月</p>
+        <p class="incident-route"><span class="route-label">経路:</span> AIの内部部品（プログラム）の不具合で他ユーザーのチャット履歴タイトルが表示される障害が発生。約1.2%の有料ユーザーの決済情報も影響を受けた</p>
+        <p class="incident-lesson"><span class="lesson-label">教訓:</span> クラウド利用は「ゼロリスクではない」前提で運用。最小限の情報入力を徹底する</p>
+      </div>
+
+      <div class="incident-card">
+        <div class="incident-no">事例 3</div>
+        <p class="incident-title">アカウント乗っ取り</p>
+        <p class="incident-meta">Group-IB 報告 ／ 2023年6月</p>
+        <p class="incident-route"><span class="route-label">経路:</span> 端末に侵入したマルウェア（パスワードなどを盗み出すタイプ）により、10万件超のChatGPTのID・パスワードがダークウェブで流通</p>
+        <p class="incident-lesson"><span class="lesson-label">教訓:</span> 多要素認証（MFA）の義務化 ＋ 端末セキュリティ対策が前提条件</p>
+      </div>
+
+    </div><!-- /.incident-grid -->
+
+    <!-- プラットフォーム比較表 -->
+    <h2 class="section-heading">主要AIサービス 法人・個人プラン 安全性比較</h2>
+    <div class="platform-table-wrap">
+      <table class="platform-table">
+        <thead>
+          <tr>
+            <th>ベンダー</th>
+            <th>プラン</th>
+            <th>学習利用</th>
+            <th>データ保持</th>
+            <th>管理者統制</th>
+            <th>データ取扱い契約<br>（DPA）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="row-personal">
+            <td rowspan="2">OpenAI<br><span class="vendor-sub">(ChatGPT)</span></td>
+            <td>個人 Free/Plus</td>
+            <td class="risk-cell">オン<br><span class="cell-note">手動オフ可</span></td>
+            <td>30日</td>
+            <td class="risk-cell">不可</td>
+            <td class="risk-cell">なし</td>
+          </tr>
+          <tr class="row-enterprise">
+            <td><strong>法人 Team/Enterprise</strong></td>
+            <td class="safe-cell"><strong>デフォルトでオフ</strong></td>
+            <td>30日<br><span class="cell-note">API申請で0日化可</span></td>
+            <td class="safe-cell">可</td>
+            <td class="safe-cell">あり</td>
+          </tr>
+          <tr class="row-personal">
+            <td rowspan="2">Anthropic<br><span class="vendor-sub">(Claude)</span></td>
+            <td>個人 Pro</td>
+            <td class="risk-cell">オン<br><span class="cell-note">手動オフ可</span></td>
+            <td>30日</td>
+            <td class="risk-cell">不可</td>
+            <td class="risk-cell">なし</td>
+          </tr>
+          <tr class="row-enterprise">
+            <td><strong>法人 Team/Enterprise</strong></td>
+            <td class="safe-cell"><strong>デフォルトでオフ</strong></td>
+            <td>30日<br><span class="cell-note">API標準7日</span></td>
+            <td class="safe-cell">可</td>
+            <td class="safe-cell">あり</td>
+          </tr>
+          <tr class="row-personal">
+            <td rowspan="2">Google<br><span class="vendor-sub">(Gemini)</span></td>
+            <td>個人 Gemini Apps</td>
+            <td class="risk-cell">オン<br><span class="cell-note">手動オフ可</span></td>
+            <td class="risk-cell">最大72h〜<br><span class="cell-note">オン時18ヶ月〜3年</span></td>
+            <td class="risk-cell">不可</td>
+            <td class="risk-cell">なし</td>
+          </tr>
+          <tr class="row-enterprise">
+            <td><strong>法人 Workspace</strong></td>
+            <td class="safe-cell"><strong>デフォルトでオフ</strong></td>
+            <td class="safe-cell">学習目的では<br>保持なし</td>
+            <td class="safe-cell">可<br><span class="cell-note">Workspace一括</span></td>
+            <td class="safe-cell">あり</td>
+          </tr>
+        </tbody>
+      </table>
+    </div><!-- /.platform-table-wrap -->
+
+    <!-- 結論ボックス -->
+    <div class="conclusion-box">
+      <p class="conclusion-title">法人プラン移行 3つの大原則</p>
+      <div class="conclusion-items">
+        <div class="conclusion-item">
+          <span class="conclusion-badge">原則①</span>
+          <p><strong>BYOAI（個人AI持ち込み）禁止 → 法人プランへ移行</strong><br>個人プランは学習オフにできず、管理者統制もない。まずここが出発点</p>
+        </div>
+        <div class="conclusion-item">
+          <span class="conclusion-badge">原則②</span>
+          <p><strong>Workspace（Google）導入企業:</strong> Gemini Business/Enterprise が 社員ID管理・データ保持期間の両面で最短ルート</p>
+        </div>
+        <div class="conclusion-item">
+          <span class="conclusion-badge">原則③</span>
+          <p><strong>高度な分析・開発を求める場合:</strong> ChatGPT Enterprise または Claude for Work ＋ SSO連携（社員IDで一括ログインできる仕組み）が必須</p>
+        </div>
+      </div>
+      <p class="conclusion-footer">→ どのプランが最適かは業種・規模・既存IT環境で異なります。30分で診断します。</p>
+    </div>
+
+    <!-- ミニCTA -->
+    <div class="cta-mini">
+      御社に合う法人プランの選定相談を 30分無料で受け付けています: sena.dx.mikawa@gmail.com
+    </div>
+
+    <footer class="page3-footer">
+      作成: 有川 瀬名（製造業×ITエンジニア）｜ Ver. 1.0 ｜ 2026年5月
+    </footer>
+
+  </section>
+  <!-- ===== /ページ3 ===== -->
+
+
+  <!-- ===== ページ4: 次世代の脅威と備え ===== -->
+  <section class="page">
+
+    <header class="page4-header">
+      <h1>次世代の脅威：AIエージェント時代に備える</h1>
+      <p class="subtitle">今後3年の競争力を左右する「先回りの守り」</p>
+    </header>
+
+    <!-- 位置づけリード -->
+    <div class="page4-lead">
+      Page 1〜3 は「今すぐの実務」、Page 4 は「今後3年で必須になる視点」をまとめます。AIが自律的に業務を実行する「AIエージェント」時代に向けて、経営者が知っておくべき次世代の脅威と備えを2項目に絞って提示します。
+    </div>
+
+    <!-- 次世代の脅威 2カード -->
+    <div class="threat-grid">
+
+      <div class="threat-card">
+        <div class="threat-no">脅威 1</div>
+        <p class="threat-title">AIへの「命令文すり替え」攻撃</p>
+        <p class="threat-mechanism"><span class="mech-label">仕組み:</span> 攻撃者がAIへの指示文を巧妙に操作し、AIに設定されたセキュリティ制限や本来の目的を突破する。特に危険なのが、外部のWebサイトやファイル内に「AIが命令と解釈するよう仕込まれた文章」を埋め込み、AIが読み込んだ瞬間に誤作動を引き起こさせる手口</p>
+        <p class="threat-lesson"><span class="lesson-label">経営への教訓:</span> AIにインターネット上の情報を要約・検索させる業務には常にリスクが伴う。社内データと外部データの取扱い領域を厳格に切り離す</p>
+      </div>
+
+      <div class="threat-card">
+        <div class="threat-no">脅威 2</div>
+        <p class="threat-title">AIエージェントの過剰権限リスク</p>
+        <p class="threat-mechanism"><span class="mech-label">仕組み:</span> データベースの読み書き、ファイル削除、外部へのデータ送信など、AIに幅広いシステムの「実行権限」を与えた状態で前述の攻撃を受けると、AI自身が「全顧客データを出力して外部に送信する」といった致命的な操作を自動的に実行してしまう</p>
+        <p class="threat-lesson"><span class="lesson-label">経営への教訓:</span> AIエージェントに与える権限の範囲は経営リスクに直結する。重要なデータ操作の前には必ず人間が承認する設計を原則とする</p>
+      </div>
+
+    </div><!-- /.threat-grid -->
+
+    <!-- 備え方 3原則ボックス -->
+    <div class="conclusion-box">
+      <p class="conclusion-title">AIエージェント導入の「備え」3原則</p>
+      <div class="conclusion-items">
+        <div class="conclusion-item">
+          <span class="conclusion-badge">原則①</span>
+          <p><strong>最小権限の原則:</strong> AIに「ファイル削除」「全データ送信」など必要以上の特権を与えない。業務に必要な最小限の操作のみ許可する</p>
+        </div>
+        <div class="conclusion-item">
+          <span class="conclusion-badge">原則②</span>
+          <p><strong>人間が最終承認（Human-in-the-Loop）:</strong> AIが作成した回答や実行内容をそのまま本番環境に反映させない。重要な操作の前に必ず人間が内容を確認し承認する工程を設ける</p>
+        </div>
+        <div class="conclusion-item">
+          <span class="conclusion-badge">原則③</span>
+          <p><strong>隔離環境（サンドボックス）の利用:</strong> AIがコードやシステム操作を実行する環境は、社内の基幹ネットワークから切り離した使い捨ての環境に限定する</p>
+        </div>
+      </div>
+      <p class="conclusion-footer">→ AIエージェント導入時の権限設計と運用ルール、30分で診断します。</p>
+    </div>
+
+    <!-- ミニCTA -->
+    <div class="cta-mini">
+      AIエージェント導入の権限設計・運用ルールの相談を 30分無料で受け付けています: sena.dx.mikawa@gmail.com
+    </div>
+
+    <footer class="page4-footer">
+      作成: 有川 瀬名（製造業×ITエンジニア）｜ Ver. 1.0 ｜ 2026年5月
+    </footer>
+
+  </section>
+  <!-- ===== /ページ4 ===== -->
+
+</body>
+</html>

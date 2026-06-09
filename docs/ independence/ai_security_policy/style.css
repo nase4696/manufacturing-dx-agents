@@ -1,0 +1,788 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap');
+
+:root {
+  --primary: #1a4fa0;
+  --accent: #e85d04;
+  --lead-bg: #eef3fb;
+  --cat-a: #fff3e0;
+  --cat-b: #e8f5e9;
+  --cat-c: #fce4ec;
+  --cta-bg: #1a4fa0;
+  --text: #1a1a1a;
+  --gray: #6b7280;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 10pt;
+  color: var(--text);
+  background: #f0f0f0;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* ======= A4 ページ ======= */
+@page {
+  size: A4;
+  margin: 0;
+}
+
+.page {
+  width: 210mm;
+  min-height: 297mm;
+  padding: 15mm 18mm;
+  page-break-after: always;
+  background: #fff;
+  margin: 0 auto 20px;
+  position: relative;
+}
+
+@media print {
+  body {
+    background: #fff;
+    margin: 0;
+  }
+  .page {
+    margin: 0;
+    page-break-after: always;
+    box-shadow: none;
+  }
+}
+
+/* ======= スクリーン表示時の見栄え ======= */
+@media screen {
+  .page {
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+  }
+}
+
+/* ======= ヘッダー ======= */
+.page-header {
+  background: var(--primary);
+  color: #fff;
+  text-align: center;
+  padding: 14px 16px 12px;
+  margin-bottom: 14px;
+  border-radius: 4px;
+}
+
+.page-header h1 {
+  font-size: 15pt;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 4px;
+}
+
+.page-header .subtitle {
+  font-size: 10pt;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.page-header .version {
+  font-size: 8pt;
+  opacity: 0.75;
+  margin-top: 4px;
+}
+
+/* ======= リードボックス ======= */
+.lead-box {
+  background: var(--lead-bg);
+  border-left: 4px solid var(--primary);
+  padding: 12px 16px;
+  margin-bottom: 14px;
+  border-radius: 0 4px 4px 0;
+}
+
+.lead-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.lead-box ul li {
+  font-weight: 700;
+  font-size: 9.5pt;
+  padding: 3px 0 3px 16px;
+  position: relative;
+}
+
+.lead-box ul li::before {
+  content: '✔';
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+  font-size: 9pt;
+}
+
+.ipa-quote {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border-left: 2px solid var(--gray);
+  color: var(--gray);
+  font-size: 7.5pt;
+  line-height: 1.5;
+}
+
+.ipa-quote cite {
+  display: block;
+  margin-top: 4px;
+  font-style: normal;
+}
+
+/* ======= 2カラムグリッド（ページ1本文） ======= */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+/* ======= 左カラム: Q&A ======= */
+.qa-section h2 {
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: var(--primary);
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 4px;
+  margin-bottom: 10px;
+}
+
+.qa-item {
+  margin-bottom: 10px;
+}
+
+.qa-item .question {
+  font-weight: 700;
+  font-size: 8.5pt;
+  color: var(--primary);
+  margin-bottom: 3px;
+}
+
+.qa-item .answer {
+  font-size: 8pt;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+/* ======= 右カラム: 5原則 ======= */
+.principles-section h2 {
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: var(--primary);
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 4px;
+  margin-bottom: 10px;
+}
+
+.principle-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  background: #f8faff;
+  border-radius: 4px;
+  border: 1px solid #dce7f8;
+}
+
+.principle-card .badge {
+  background: var(--primary);
+  color: #fff;
+  font-size: 8pt;
+  font-weight: 700;
+  min-width: 38px;
+  text-align: center;
+  padding: 2px 4px;
+  border-radius: 3px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.principle-card .content .term {
+  font-weight: 700;
+  font-size: 8.5pt;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.principle-card .content .desc {
+  font-size: 7.5pt;
+  color: var(--gray);
+  line-height: 1.4;
+}
+
+/* ======= フッター ======= */
+.page-footer {
+  border-top: 1px solid #d1d5db;
+  padding-top: 8px;
+  margin-top: 10px;
+  font-size: 7.5pt;
+  color: var(--gray);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.page-footer .cta-contact {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* ======= ページ2: ヘッダー ======= */
+.page2-header {
+  background: var(--primary);
+  color: #fff;
+  text-align: center;
+  padding: 12px 16px 10px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+}
+
+.page2-header h1 {
+  font-size: 13pt;
+  font-weight: 700;
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+
+.page2-header .subtitle {
+  font-size: 9pt;
+  opacity: 0.9;
+}
+
+/* ======= リスク解消ボックス（ページ2） ======= */
+.risk-insight-box {
+  background: #e8f4fd;
+  border: 1.5px solid #90caf9;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+}
+
+.risk-insight-box .risk-insight-title {
+  font-size: 8.5pt;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 7px;
+  line-height: 1.45;
+}
+
+.risk-items {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.risk-item {
+  padding-left: 4px;
+}
+
+.risk-item .risk-label {
+  font-size: 7.5pt;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 1px;
+}
+
+.risk-item .risk-tag {
+  font-weight: 400;
+  font-size: 7pt;
+  color: var(--gray);
+}
+
+.risk-item .risk-solution {
+  font-size: 7.5pt;
+  color: #166534;
+  padding-left: 10px;
+  line-height: 1.5;
+}
+
+.risk-item .risk-example {
+  font-size: 7pt;
+  color: var(--gray);
+  font-style: italic;
+}
+
+.risk-insight-box .risk-conclusion {
+  margin-top: 7px;
+  padding-top: 6px;
+  border-top: 1px dashed #90caf9;
+  font-size: 8pt;
+  font-weight: 700;
+  color: var(--primary);
+  text-align: center;
+}
+
+/* ======= カテゴリカード（ページ2） ======= */
+.category-card {
+  border-left: 4px solid var(--accent);
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  border-radius: 0 4px 4px 0;
+}
+
+.category-card.cat-a { background: var(--cat-a); }
+.category-card.cat-b { background: var(--cat-b); }
+.category-card.cat-c { background: var(--cat-c); }
+
+.category-card .cat-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.category-card .cat-icon {
+  font-size: 14pt;
+  line-height: 1;
+}
+
+.category-card .cat-title {
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.category-card .forbidden-label {
+  font-size: 7.5pt;
+  font-weight: 700;
+  color: #b91c1c;
+  margin-bottom: 4px;
+}
+
+.category-card ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 8px;
+}
+
+.category-card ul li {
+  font-size: 8pt;
+  padding: 2px 0 2px 14px;
+  position: relative;
+  color: var(--text);
+}
+
+.category-card ul li::before {
+  content: '×';
+  position: absolute;
+  left: 0;
+  color: #b91c1c;
+  font-weight: 700;
+  font-size: 7.5pt;
+}
+
+.safe-alt {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 3px;
+  padding: 7px 10px;
+  font-size: 7.5pt;
+  color: var(--text);
+  line-height: 1.55;
+}
+
+.safe-alt strong {
+  color: #166534;
+}
+
+/* ======= 公的指針クレジット ======= */
+.compliance-note {
+  text-align: right;
+  font-size: 7pt;
+  color: var(--gray);
+  margin-top: 12px;
+  margin-bottom: 14px;
+  line-height: 1.7;
+}
+
+.compliance-note .compliance-title {
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.compliance-note .compliance-note-footer {
+  margin-top: 4px;
+  font-style: italic;
+  color: var(--gray);
+  font-size: 6.5pt;
+}
+
+/* ======= CTAボックス ======= */
+.cta-box {
+  background: var(--cta-bg);
+  color: #fff;
+  text-align: center;
+  padding: 16px 24px;
+  border-radius: 6px;
+  margin-top: 4px;
+}
+
+.cta-box .cta-headline {
+  font-size: 11pt;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.cta-box .cta-body {
+  font-size: 8.5pt;
+  opacity: 0.9;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.cta-box .cta-button {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  font-size: 10pt;
+  padding: 8px 24px;
+  border-radius: 4px;
+  text-decoration: none;
+  margin-bottom: 10px;
+}
+
+.cta-box .cta-contact {
+  font-size: 8pt;
+  opacity: 0.85;
+}
+
+/* ======= ページ2フッター ======= */
+.page2-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin-top: 12px;
+  padding-top: 6px;
+  font-size: 7.5pt;
+  color: var(--gray);
+  text-align: center;
+}
+
+/* ======= ページ3: ヘッダー ======= */
+.page3-header {
+  background: var(--primary);
+  color: #fff;
+  text-align: center;
+  padding: 12px 16px 10px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+}
+
+.page3-header h1 {
+  font-size: 13pt;
+  font-weight: 700;
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+
+.page3-header .subtitle {
+  font-size: 9pt;
+  opacity: 0.9;
+}
+
+/* ======= インシデント3カード ======= */
+.incident-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.incident-card {
+  background: #fff8f0;
+  border: 1.5px solid #f5c28a;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 7.5pt;
+  line-height: 1.5;
+}
+
+.incident-no {
+  background: var(--accent);
+  color: #fff;
+  font-size: 7.5pt;
+  font-weight: 700;
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 3px;
+  margin-bottom: 5px;
+}
+
+.incident-title {
+  font-weight: 700;
+  font-size: 8.5pt;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.incident-meta {
+  font-size: 7pt;
+  color: var(--gray);
+  margin-bottom: 5px;
+  font-style: italic;
+}
+
+.incident-route {
+  margin-bottom: 5px;
+  color: var(--text);
+}
+
+.route-label {
+  font-weight: 700;
+  color: var(--gray);
+}
+
+.incident-lesson {
+  background: rgba(26, 79, 160, 0.06);
+  border-left: 2px solid var(--primary);
+  padding: 3px 6px;
+  border-radius: 0 3px 3px 0;
+  color: var(--primary);
+}
+
+.lesson-label {
+  font-weight: 700;
+}
+
+/* ======= セクション見出し ======= */
+.section-heading {
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: var(--primary);
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 4px;
+  margin-bottom: 8px;
+}
+
+/* ======= プラットフォーム比較表 ======= */
+.platform-table-wrap {
+  margin-bottom: 12px;
+}
+
+.platform-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 7.5pt;
+}
+
+.platform-table th {
+  background: var(--primary);
+  color: #fff;
+  padding: 5px 7px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 7.5pt;
+  border: 1px solid #1a3a80;
+}
+
+.platform-table td {
+  padding: 5px 7px;
+  border: 1px solid #d1d5db;
+  text-align: center;
+  vertical-align: middle;
+  line-height: 1.4;
+}
+
+.platform-table .vendor-sub {
+  font-size: 6.5pt;
+  color: var(--gray);
+  display: block;
+}
+
+.platform-table .cell-note {
+  font-size: 6.5pt;
+  color: var(--gray);
+  display: block;
+}
+
+.row-personal td {
+  background: #fff8f0;
+}
+
+.row-enterprise td {
+  background: #f0f7ff;
+}
+
+.risk-cell {
+  color: #b91c1c;
+}
+
+.safe-cell {
+  color: #166534;
+}
+
+/* ======= 結論ボックス ======= */
+.conclusion-box {
+  background: #e8f4fd;
+  border: 1.5px solid #90caf9;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+}
+
+.conclusion-title {
+  font-size: 9pt;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.conclusion-items {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 8px;
+}
+
+.conclusion-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 7.5pt;
+  line-height: 1.5;
+}
+
+.conclusion-badge {
+  background: var(--primary);
+  color: #fff;
+  font-size: 7pt;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 3px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.conclusion-footer {
+  margin-top: 8px;
+  padding-top: 6px;
+  border-top: 1px dashed #90caf9;
+  font-size: 8pt;
+  font-weight: 700;
+  color: var(--primary);
+  text-align: center;
+}
+
+/* ======= ミニCTA ======= */
+.cta-mini {
+  background: #fff3e0;
+  border: 1.5px solid var(--accent);
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-size: 8pt;
+  font-weight: 700;
+  color: var(--accent);
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* ======= ページ3フッター ======= */
+.page3-footer {
+  border-top: 1px solid #d1d5db;
+  padding-top: 6px;
+  font-size: 7.5pt;
+  color: var(--gray);
+  text-align: center;
+}
+
+/* ======= ページ4: ヘッダー ======= */
+.page4-header {
+  background: var(--primary);
+  color: #fff;
+  text-align: center;
+  padding: 12px 16px 10px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+}
+
+.page4-header h1 {
+  font-size: 13pt;
+  font-weight: 700;
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+
+.page4-header .subtitle {
+  font-size: 9pt;
+  opacity: 0.9;
+}
+
+/* ======= ページ4: 位置づけリード ======= */
+.page4-lead {
+  background: var(--lead-bg);
+  border-left: 4px solid var(--primary);
+  padding: 10px 14px;
+  margin-bottom: 14px;
+  border-radius: 0 4px 4px 0;
+  font-size: 8.5pt;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+/* ======= 次世代の脅威 2カード ======= */
+.threat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.threat-card {
+  background: #fef2f2;
+  border: 1.5px solid #fca5a5;
+  border-radius: 6px;
+  padding: 12px 14px;
+  font-size: 8pt;
+  line-height: 1.55;
+}
+
+.threat-no {
+  background: #b91c1c;
+  color: #fff;
+  font-size: 7.5pt;
+  font-weight: 700;
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 3px;
+  margin-bottom: 5px;
+}
+
+.threat-title {
+  font-weight: 700;
+  font-size: 9pt;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.threat-mechanism {
+  margin-bottom: 6px;
+  color: var(--text);
+}
+
+.mech-label {
+  font-weight: 700;
+  color: var(--gray);
+}
+
+.threat-lesson {
+  background: rgba(26, 79, 160, 0.06);
+  border-left: 2px solid var(--primary);
+  padding: 4px 8px;
+  border-radius: 0 3px 3px 0;
+  color: var(--primary);
+}
+
+/* ======= ページ4フッター ======= */
+.page4-footer {
+  border-top: 1px solid #d1d5db;
+  padding-top: 6px;
+  font-size: 7.5pt;
+  color: var(--gray);
+  text-align: center;
+}
